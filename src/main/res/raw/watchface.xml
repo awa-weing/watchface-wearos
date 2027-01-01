@@ -1,0 +1,25 @@
+<WatchFace width="450" height="450">
+    <Metadata key="CLOCK_TYPE" value="DIGITAL" />
+    <Metadata key="PREVIEW_TIME" value="10:08:32" />
+    <Scene backgroundColor="#000000">
+        <PartText x="0" y="90" width="450" height="44">
+            <Text align="CENTER">
+                <Font family="SYNC_TO_DEVICE" size="32" color="#80CBC4">
+                    <Template>%s月%s日 %s<Parameter expression="[MONTH]" /><Parameter expression="[DAY]" /><Parameter expression="[DAY_OF_WEEK_S]" /></Template>
+                </Font>
+            </Text>
+        </PartText>
+        <DigitalClock x="0" y="155" width="450" height="140">
+            <TimeText format="hh:mm" hourFormat="SYNC_TO_DEVICE" align="CENTER" x="0" y="0" width="450" height="140">
+                <Font family="SYNC_TO_DEVICE" size="120" color="#FFFFFF" />
+            </TimeText>
+        </DigitalClock>
+        <PartText x="0" y="320" width="450" height="44">
+            <Text align="CENTER">
+                <Font family="SYNC_TO_DEVICE" size="30" color="#BBBBBB">
+                    <Template>电量 %s%%<Parameter expression="[BATTERY_PERCENT]" /></Template>
+                </Font>
+            </Text>
+        </PartText>
+    </Scene>
+</WatchFace>
